@@ -1,5 +1,5 @@
 # renovate: datasource=github-releases depName=hadolint/hadolint
-ARG HADOLINT_VERSION=v2.15.1
+ARG HADOLINT_VERSION=v2.16.1
 
 # Node.js base image (semantic-release >= 26 requires Node.js >= 26.13,
 # the Alpine nodejs package ships an older release)
